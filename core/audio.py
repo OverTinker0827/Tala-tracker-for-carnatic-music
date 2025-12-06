@@ -33,8 +33,8 @@ def load_buffer(filename,dur=0.2):
     def play():
         sa.play_buffer(data, 1, 2, 44100)  
     return play
-high=load_buffer("../assests/audio/high.mp3")
-low=load_buffer("../assests/audio/low.mp3")
+high=load_buffer("./assests/audio/high.mp3")
+low=load_buffer("./assests/audio/low.mp3")
 def play(state):
     
     if state:

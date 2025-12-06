@@ -1,8 +1,22 @@
 
 
 #struct is a list with I for laghu, O for dhruta and U for anudhruta
-taalas={"dhruva":["I","O","I","I"],"roopaka":["O","I"],"triputa":["I","O","O"]}
-jaathis={"chathurasya":4}
+taalas={"Dhruva":["I","O","I","I"],
+        "Roopaka":["O","I"],
+        "Triputa":["I","O","O"],
+        "Eka":      ["I"],
+        "Ata":      ["I", "I", "O", "O"],
+        "Matya":    ["I", "O", "I"], 
+        "Jhampa":   ["I", "U", "O"]
+        }
+jaathis = {
+    "Tisra": 3,
+    "Chathurasya": 4,
+    "Khanda": 5,
+    "Misra": 7,
+    "Sankeerna": 9
+}
+
 def tala(jathi, struct):
     count=jaathis.get(jathi)
     temp=[]

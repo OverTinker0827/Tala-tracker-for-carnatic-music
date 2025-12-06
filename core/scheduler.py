@@ -1,6 +1,6 @@
 import time,sched
-from audio import play
-from structures import get_tala
+from core.audio import play
+from core.structures import get_tala
 s=sched.scheduler(time.time,time.sleep)
 name="chathurasya triputa"
 
@@ -8,11 +8,13 @@ name="chathurasya triputa"
 
 def get_struct(name):
     return get_tala(name)
-struct=get_struct(name)
-print(struct)
 
+def start(name,bpm):
 
-def trigger(bpm=360):
+    struct=get_struct(name)
+    print(struct)
+    trigger(struct,bpm)
+def trigger(struct,bpm=360):
     next_tick = time.perf_counter()
     last_time = time.perf_counter()
     state=1
@@ -44,7 +46,5 @@ def trigger(bpm=360):
         delay=next_tick-time.perf_counter()
         if delay>0:
             time.sleep(delay)
-trigger()
-
 
 
