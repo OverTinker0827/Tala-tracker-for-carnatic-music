@@ -1,8 +1,7 @@
 import time,sched
 from core.audio import play
 from core.structures import get_tala
-s=sched.scheduler(time.time,time.sleep)
-name="chathurasya triputa"
+
 
 
 
